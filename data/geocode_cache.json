@@ -39,7 +39,15 @@
   38.6361498,
   -90.2263852
  ],
+ "3229 washington ave., st. louis, mo, 63103": [
+  38.637929,
+  -90.225791
+ ],
  "3301 washington ave, st. louis, mo 63103": [
+  38.637794,
+  -90.226344
+ ],
+ "3301 washington ave., st. louis, mo": [
   38.637794,
   -90.226344
  ],
@@ -107,6 +115,10 @@
  "4580 scott ave, st. louis, mo": [
   38.6351933,
   -90.262646
+ ],
+ "501 n grand blvd, st. louis, mo": [
+  38.6385351,
+  -90.2322865
  ],
  "527 n grand blvd, st. louis, mo": [
   38.6391224,
